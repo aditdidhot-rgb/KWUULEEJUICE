@@ -86,7 +86,7 @@ const PRODUCTS = [
 /* =========================================================
    STATE & FALLBACK GAMBAR
    ========================================================= */
-const ASSET_VERSION = '20261206';
+const ASSET_VERSION = '20261206-2';
 
 function withAssetVersion(path) {
   if (!path || path.startsWith('data:')) return path;
