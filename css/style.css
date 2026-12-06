@@ -347,7 +347,7 @@ button {
 }
 
 .hero-brand-divider {
-  width: 44px;
+  width: 100%;
   height: 2px;
   background: var(--color-yellow);
   border-radius: 2px;

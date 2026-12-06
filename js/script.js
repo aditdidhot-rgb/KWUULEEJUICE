@@ -102,7 +102,7 @@ function buildFallbackSvgUri(title) {
     <circle cx="400" cy="360" r="190" fill="#F4EFE0"/>
     <circle cx="400" cy="360" r="130" fill="#568B43" opacity="0.14"/>
     <text x="400" y="355" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="30" fill="#204B25">U LEE JUICE</text>
-    <text x="400" y="395" text-anchor="middle" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#568B43">SEGAR SEHAT BAHAGIA</text>
+    <text x="400" y="395" text-anchor="middle" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#568B43">SEHAT SEGAR UENAK</text>
     <text x="400" y="650" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="28" fill="#204B25">${safeTitle}</text>
   </svg>`;
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
