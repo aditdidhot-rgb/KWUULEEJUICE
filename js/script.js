@@ -35,7 +35,7 @@ const PRODUCTS = [
   { id: 'jus-jambu', name: 'Jus Jambu', category: 'fresh-juice', image: 'images/products/jus-jambu.jpg' },
   { id: 'jus-naga', name: 'Jus Naga', category: 'fresh-juice', image: 'images/products/jus-naga.jpg' },
   { id: 'jus-melon', name: 'Jus Melon', category: 'fresh-juice', image: 'images/products/jus-melon.jpg' },
-  { id: 'jus-buah-nanas', name: 'Jus Nanas', category: 'fresh-juice', image: 'images/products/jus-buah-nanas.jpg' },
+  { id: 'jus-buah-nanas', name: 'Jus Nanas', category: 'fresh-juice', image: 'images/products/jus-nanas.jpg' },
   { id: 'jus-mangga', name: 'Jus Mangga', category: 'fresh-juice', image: 'images/products/jus-mangga.jpg' },
   { id: 'jus-semangka', name: 'Jus Semangka', category: 'fresh-juice', image: 'images/products/jus-semangka.jpg' },
   { id: 'jus-jeruk', name: 'Jus Jeruk', category: 'fresh-juice', image: 'images/products/jus-jeruk.jpg' },
@@ -78,7 +78,7 @@ const PRODUCTS = [
   { id: 'seblak-sayur', name: 'Seblak Sayur', category: 'seblak', image: 'images/products/seblak-sayur.jpg' },
 
   // ================= TOPPING (3) =================
-  { id: 'cuanki', name: 'Cuanki', category: 'topping', image: 'images/products/cuanki.png' },
+  { id: 'cuanki', name: 'Cuanki', category: 'topping', image: 'images/products/cuanki.jpg' },
   { id: 'chikuwa', name: 'Chikuwa', category: 'topping', image: 'images/products/cikuwa.jpg' },
   { id: 'dumpling', name: 'Dumpling', category: 'topping', image: 'images/products/dumpling.jpg' }
 ];
