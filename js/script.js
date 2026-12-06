@@ -86,6 +86,13 @@ const PRODUCTS = [
 /* =========================================================
    STATE & FALLBACK GAMBAR
    ========================================================= */
+const ASSET_VERSION = '20261206';
+
+function withAssetVersion(path) {
+  if (!path || path.startsWith('data:')) return path;
+  return path.includes('?') ? `${path}&v=${ASSET_VERSION}` : `${path}?v=${ASSET_VERSION}`;
+}
+
 let activeCategory = 'all';
 
 function buildFallbackSvgUri(title) {
@@ -151,7 +158,7 @@ function renderProducts() {
 
     const img = document.createElement('img');
     img.className = 'product-img';
-    img.src = product.image;
+    img.src = withAssetVersion(product.image);
     img.alt = product.name;
     img.loading = 'lazy';
     img.width = 400;
@@ -229,7 +236,7 @@ function openLightbox(product) {
   if (!backdrop || !product) return;
 
   imgEl.dataset.fallbackApplied = '0';
-  imgEl.src = product.image;
+  imgEl.src = withAssetVersion(product.image);
   imgEl.alt = product.name;
   imgEl.onerror = () => handleProductImageError(imgEl, product.name);
 

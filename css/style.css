@@ -558,6 +558,7 @@ button {
    MENU CATALOG SECTION
    ========================================================= */
 .menu-section {
+  position: relative;
   background: var(--color-white);
   border-top: 1px solid var(--color-line);
   border-bottom: 1px solid var(--color-line);
@@ -1108,7 +1109,7 @@ button {
 
   .nav-menu {
     position: fixed;
-    top: 72px;
+    top: 78px;
     left: 16px;
     right: 16px;
     z-index: 1001;
@@ -1172,7 +1173,7 @@ button {
   }
 
   .hero {
-    padding: 92px 0 56px;
+    padding: 102px 0 56px;
   }
 
   .hero-grid {
@@ -1265,8 +1266,12 @@ button {
     font-size: 1.04rem;
   }
 
+  .nav-menu {
+    top: 74px;
+  }
+
   .hero {
-    padding: 84px 0 44px;
+    padding: 96px 0 52px;
   }
 
   .hero-grid {
